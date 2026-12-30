@@ -2,7 +2,7 @@
 
 I'm a CS student at Portland State who writes backend and systems code, mostly in C++, Python and Node. I'm open to internships.
 
-**[Portfolio](https://nour-nada.github.io/website-portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/nour-nada-086aba30a/)** · **[nour.nada.dev@gmail.com](mailto:nour.nada.dev@gmail.com)**
+<a href="https://nour-nada.github.io/website-portfolio/"><img src="https://img.shields.io/badge/Portfolio-e0592a?style=for-the-badge" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/nour-nada-086aba30a/"><img src="https://img.shields.io/badge/LinkedIn-e0592a?style=for-the-badge" alt="LinkedIn"/></a> <a href="mailto:nour.nada.dev@gmail.com"><img src="https://img.shields.io/badge/Email-e0592a?style=for-the-badge" alt="Email"/></a>
 
 ## Projects
 
@@ -12,13 +12,9 @@ A self-hosted alternative to Google Drive. Your files stay on a machine at home,
 
 <a href="https://github.com/Nour-Nada/Sorbus"><img src="assets/sorbus.svg" alt="Browser to Node gateway in the cloud, then through a Cloudflare tunnel to a C++ file server and disk at home" width="100%"/></a>
 
-**[Code](https://github.com/Nour-Nada/Sorbus)** · **[Screenshots](https://github.com/Nour-Nada/Sorbus#screenshots)** · **[Setup](https://github.com/Nour-Nada/Sorbus#deployment--getting-started)**
+<a href="https://github.com/Nour-Nada/Sorbus"><img src="https://img.shields.io/badge/Code-e0592a?style=for-the-badge" alt="Code"/></a> <a href="https://github.com/Nour-Nada/Sorbus#screenshots"><img src="https://img.shields.io/badge/Screenshots-e0592a?style=for-the-badge" alt="Screenshots"/></a> <a href="https://github.com/Nour-Nada/Sorbus#deployment--getting-started"><img src="https://img.shields.io/badge/Setup-e0592a?style=for-the-badge" alt="Setup"/></a>
 
-<img src="https://img.shields.io/badge/C++-f34b7d?logo=cplusplus&logoColor=white&style=flat-square" alt="C++"/>
-<img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square" alt="Node.js"/>
-<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square" alt="SQLite"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square" alt="Docker"/>
+<img src="https://img.shields.io/badge/C++-f34b7d?logo=cplusplus&logoColor=white&style=flat-square" alt="C++"/>&nbsp;<img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square" alt="Node.js"/>&nbsp;<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React"/>&nbsp;<img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square" alt="SQLite"/>&nbsp;<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square" alt="Docker"/>
 
 <table>
 <tr>
@@ -30,7 +26,7 @@ A self-hosted alternative to Google Drive. Your files stay on a machine at home,
 
 Terminal chat with rooms, private messages and file transfer. It runs on a protocol I designed on top of TCP.
 
-**[Code](https://github.com/Nour-Nada/IRC_Application)** · **[Protocol spec](https://github.com/Nour-Nada/IRC_Application/blob/main/IRC-Specification_Nour-Nada.pdf)**
+<a href="https://github.com/Nour-Nada/IRC_Application"><img src="https://img.shields.io/badge/Code-e0592a?style=for-the-badge" alt="Code"/></a> <a href="https://github.com/Nour-Nada/IRC_Application/blob/main/IRC-Specification_Nour-Nada.pdf"><img src="https://img.shields.io/badge/Protocol_spec-e0592a?style=for-the-badge" alt="Protocol spec"/></a>
 
 <img src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white&style=flat-square" alt="Python"/>
 <img src="https://img.shields.io/badge/TCP_sockets-444444?style=flat-square" alt="TCP sockets"/>
@@ -44,7 +40,7 @@ Terminal chat with rooms, private messages and file transfer. It runs on a proto
 
 A site for posting and joining volunteer events around Portland. Three of us built it in 24 hours at a PSU hackathon. I did the backend and database.
 
-**[Code](https://github.com/Nour-Nada/BeHelp-Hackathon)** · **[Live demo](https://norsehack-2026.onrender.com)**
+<a href="https://github.com/Nour-Nada/BeHelp-Hackathon"><img src="https://img.shields.io/badge/Code-e0592a?style=for-the-badge" alt="Code"/></a> <a href="https://norsehack-2026.onrender.com"><img src="https://img.shields.io/badge/Live_demo-e0592a?style=for-the-badge" alt="Live demo"/></a>
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React"/>
@@ -62,7 +58,7 @@ A site for posting and joining volunteer events around Portland. Three of us bui
 
 A Blender addon that ranks every object in a scene by vertex and face count, so you can find what is slowing down a render. On sale with a 5-star rating.
 
-**[Store page](https://superhivemarket.com/products/vertex-reader)**
+<a href="https://superhivemarket.com/products/vertex-reader"><img src="https://img.shields.io/badge/Store_page-e0592a?style=for-the-badge" alt="Store page"/></a>
 
 <img src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white&style=flat-square" alt="Python"/>
 <img src="https://img.shields.io/badge/Blender_API-E87D0D?logo=blender&logoColor=white&style=flat-square" alt="Blender API"/>
@@ -76,7 +72,7 @@ A Blender addon that ranks every object in a scene by vertex and face count, so 
 
 My own site, written without a framework. The 3D background runs on Three.js.
 
-**[Code](https://github.com/Nour-Nada/website-portfolio)** · **[Visit](https://nour-nada.github.io/website-portfolio/)**
+<a href="https://github.com/Nour-Nada/website-portfolio"><img src="https://img.shields.io/badge/Code-e0592a?style=for-the-badge" alt="Code"/></a> <a href="https://nour-nada.github.io/website-portfolio/"><img src="https://img.shields.io/badge/Visit-e0592a?style=for-the-badge" alt="Visit"/></a>
 
 <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white&style=flat-square" alt="HTML"/>
 <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white&style=flat-square" alt="CSS"/>
