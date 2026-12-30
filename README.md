@@ -1,190 +1,96 @@
-<div align="center">
+<img src="assets/header.svg" alt="Nour Nada. From raw sockets to rendered pixels." width="100%"/>
 
-<!-- Animated header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Nour%20Nada&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Systems%20and%20Backend%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+I'm a CS student at Portland State who writes backend and systems code, mostly in C++, Python and Node. I'm open to internships.
 
-<!-- Typing animation -->
-<a href="https://github.com/Nour-Nada">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Systems+and+backend+engineering;C%2B%2B+%C2%B7+networking+%C2%B7+distributed+systems;Building+open-source+self-hosted+software;From+raw+sockets+to+full+web+apps" alt="Typing animation" />
-</a>
+**[Portfolio](https://nour-nada.github.io/website-portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/nour-nada-086aba30a/)** · **[nour.nada.dev@gmail.com](mailto:nour.nada.dev@gmail.com)**
 
-<br/><br/>
+## Projects
 
-<!-- Social badges -->
-<a href="https://nour-nada.github.io/website-portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-2c5364?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/nour-nada-086aba30a/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:nour.nada.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/Nour-Nada?tab=followers">
-  <img src="https://img.shields.io/badge/Follow-203a43?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/>
-</a>
+### [Sorbus](https://github.com/Nour-Nada/Sorbus)
 
-</div>
+A self-hosted alternative to Google Drive. Your files stay on a machine at home, and you get to them from any browser without opening a port on your network.
 
-<br/>
+<a href="https://github.com/Nour-Nada/Sorbus"><img src="assets/sorbus.svg" alt="Browser to Node gateway in the cloud, then through a Cloudflare tunnel to a C++ file server and disk at home" width="100%"/></a>
 
-<!-- ============ FLAGSHIP PROJECT ============ -->
+**[Code](https://github.com/Nour-Nada/Sorbus)** · **[Screenshots](https://github.com/Nour-Nada/Sorbus#screenshots)** · **[Setup](https://github.com/Nour-Nada/Sorbus#deployment--getting-started)**
+
+<img src="https://img.shields.io/badge/C++-f34b7d?logo=cplusplus&logoColor=white&style=flat-square" alt="C++"/>
+<img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square" alt="Node.js"/>
+<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square" alt="SQLite"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square" alt="Docker"/>
 
 <table>
 <tr>
-<td width="2000" align="center">
+<td width="50%" valign="top">
 
-<h2 align="center">☁️ Sorbus — Self-Hosted Cloud Storage</h2>
+<a href="https://github.com/Nour-Nada/IRC_Application"><img src="assets/irc.svg" alt="Two terminals chatting" width="100%"/></a>
 
-<p align="center"><b>Your files. Your hardware. No subscription.</b><br/>
-An open-source, lightweight Dropbox / Google Drive alternative that runs on your own machine.</p>
+### [IRC Application](https://github.com/Nour-Nada/IRC_Application)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-f34b7d?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+Terminal chat with rooms, private messages and file transfer. It runs on a protocol I designed on top of TCP.
 
-<details>
-<summary><b>🔍 Architecture overview</b></summary>
-<br/>
+**[Code](https://github.com/Nour-Nada/IRC_Application)** · **[Protocol spec](https://github.com/Nour-Nada/IRC_Application/blob/main/IRC-Specification_Nour-Nada.pdf)**
 
-<div align="left">
+<img src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white&style=flat-square" alt="Python"/>
+<img src="https://img.shields.io/badge/TCP_sockets-444444?style=flat-square" alt="TCP sockets"/>
 
-- ⚙️ **C++ HTTP file server** with direct filesystem access, SQLite metadata in WAL mode, owner/editor/viewer access control, and lazy per-folder loading to keep payloads small
-- 🔐 **Node.js/Express API gateway** as the sole public security boundary — JWT verification, bcrypt password hashing, rate limiting, and CORS enforcement across 40+ endpoints
-- 🖥️ **React SPA** with three file-browser views, drag-and-drop uploads with live progress, and automatic token refresh
-- 🐳 **Containerized web tier** (Docker Compose + nginx) exposed through a Cloudflare tunnel, while the file server stays native for root filesystem access
+</td>
+<td width="50%" valign="top">
 
-</div>
+<a href="https://github.com/Nour-Nada/BeHelp-Hackathon"><img src="assets/behelp.png" alt="BeHelp home page" width="100%"/></a>
 
-</details>
+### [BeHelp](https://github.com/Nour-Nada/BeHelp-Hackathon)
 
-<p align="center">
-  <a href="https://github.com/Nour-Nada/Sorbus"><b>⭐ Explore the repo</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Nour-Nada/Sorbus/issues"><b>🐛 Report an issue</b></a> &nbsp;·&nbsp;
-  <b>🔀 PRs welcome</b>
-</p>
+A site for posting and joining volunteer events around Portland. Three of us built it in 24 hours at a PSU hackathon. I did the backend and database.
+
+**[Code](https://github.com/Nour-Nada/BeHelp-Hackathon)** · **[Live demo](https://norsehack-2026.onrender.com)**
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square" alt="React"/>
+<img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=flat-square" alt="Express"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white&style=flat-square" alt="Supabase"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://superhivemarket.com/products/vertex-reader"><img src="assets/vertex-reader.svg" alt="Objects ranked by vertex count" width="100%"/></a>
+
+### [Vertex Reader](https://superhivemarket.com/products/vertex-reader)
+
+A Blender addon that ranks every object in a scene by vertex and face count, so you can find what is slowing down a render. On sale with a 5-star rating.
+
+**[Store page](https://superhivemarket.com/products/vertex-reader)**
+
+<img src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white&style=flat-square" alt="Python"/>
+<img src="https://img.shields.io/badge/Blender_API-E87D0D?logo=blender&logoColor=white&style=flat-square" alt="Blender API"/>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Nour-Nada/website-portfolio"><img src="assets/portfolio.webp" alt="Rotating particle sphere behind my name" width="100%"/></a>
+
+### [Portfolio site](https://github.com/Nour-Nada/website-portfolio)
+
+My own site, written without a framework. The 3D background runs on Three.js.
+
+**[Code](https://github.com/Nour-Nada/website-portfolio)** · **[Visit](https://nour-nada.github.io/website-portfolio/)**
+
+<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white&style=flat-square" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white&style=flat-square" alt="CSS"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white&style=flat-square" alt="Three.js"/>
 
 </td>
 </tr>
 </table>
 
-<!-- ============ PROJECT GRID ============ -->
+## Languages and tools
 
-## 🚀 Projects
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" alt="C++, C, Python, JavaScript, TypeScript, HTML, CSS"/>
 
-<table>
-<tr>
-<td width="1000" valign="top">
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,postgres,sqlite,docker&theme=dark" alt="Node.js, Express, React, PostgreSQL, SQLite, Docker"/>
 
-<h3 align="center"><a href="https://github.com/Nour-Nada/IRC_Application">💬 IRC Application</a></h3>
-
-<p align="center">A chat application built on a <b>custom application-layer protocol over TCP/IP</b> — stateful stream framing, room management, private messaging, and concurrent file transfer on a multithreaded server with end-to-end Fernet encryption.</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Sockets-203a43?style=flat-square" alt="Sockets"/>
-  <img src="https://img.shields.io/badge/Multithreading-203a43?style=flat-square" alt="Multithreading"/>
-</p>
-
-</td>
-<td width="1000" valign="top">
-
-<h3 align="center"><a href="https://github.com/Nour-Nada/BeHelp-Hackathon">🤝 BeHelp</a></h3>
-
-<p align="center">Volunteer platform built with a 3-person team at the PSU Hackathon — real-time event creation and RSVPs. I designed the backend architecture and data schema to support thousands of concurrent users.</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
-</p>
-
-</td>
-</tr>
-<tr>
-<td width="1000" valign="top">
-
-<h3 align="center">🎨 Vertex-Reader</h3>
-
-<p align="center">A Blender performance addon that identifies high-vertex-count objects to reduce render latency. Shipped with full technical documentation — <b>⭐ 5-star rated</b> by users.</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Blender_API-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender API"/>
-</p>
-
-</td>
-<td width="1000" valign="top">
-
-<h3 align="center"><a href="https://github.com/Nour-Nada/website-portfolio">🌐 Portfolio Website</a></h3>
-
-<p align="center">My personal site with interactive 3D elements — where backend engineering and 3D art meet. <a href="https://nour-nada.github.io/website-portfolio/"><b>Visit it live →</b></a></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
-
-</td>
-</tr>
-</table>
-
-<!-- ============ ABOUT ============ -->
-
-## 👨‍💻 About Me
-
-```cpp
-class Nour {
-public:
-    std::string focus    = "Systems architecture & backend infrastructure";
-    std::string happyAt  = "The layer where sockets, threads, and databases meet";
-    std::string funFact  = "4+ years of Blender";
-
-    std::vector<std::string> currentlyInto() {
-        return { "Distributed systems", "Network protocols", "Self-hosted software" };
-    }
-};
-```
-
-- ⚙️ I work across the stack — C++ services, custom application-layer protocols, and socket-level networking, surfaced through modern web frontends
-- ☁️ Focused on **self-hosted, open-source infrastructure** — that's why Sorbus exists
-- 🎨 Outside of systems work, I've done **3D art in Blender for 4+ years** — photorealistic rendering, animation, and a published addon
-- 🎓 CS student at Portland State University
-- 📫 Reach me at [nour.nada.dev@gmail.com](mailto:nour.nada.dev@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/nour-nada-086aba30a/)
-
-<!-- ============ TECH STACK ============ -->
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" alt="Languages"/>
-
-### Backend & Data
-<img src="https://skillicons.dev/icons?i=nodejs,express,react,postgres,sqlite,docker&theme=dark" alt="Backend and data"/>
-
-### Tools
-<img src="https://skillicons.dev/icons?i=linux,git,github,gitlab,vim,blender,ps&theme=dark" alt="Tools"/>
-
-<br/>
-
-`Distributed Systems` · `System Design` · `REST APIs` · `Microservices` · `TCP/IP` · `Concurrent Programming` · `Multithreading`
-
-</div>
-
----
-
-<div align="center">
-
-*"From raw sockets to rendered pixels."*
-
-<!-- Footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%"/>
-
-</div>
+<img src="https://skillicons.dev/icons?i=linux,git,github,gitlab,vim&theme=dark" alt="Linux, Git, GitHub, GitLab, Vim"/>
